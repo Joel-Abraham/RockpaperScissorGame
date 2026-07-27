@@ -18,7 +18,7 @@ imgAI = None
 scores =[0,0] #[AI,Player]
 
 while True:
-    imgBG = cv2.imread("Resources/BG.png")
+    imgBG = cv2.imread("Images/BG.png")
     imgBG = cv2.resize(imgBG, (1280, 720))
 
     success, img = cap.read()
